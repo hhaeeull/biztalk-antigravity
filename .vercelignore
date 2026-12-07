@@ -1,0 +1,8 @@
+.venv/
+.env
+.git/
+.vscode/
+.agents/
+__pycache__/
+*.pyc
+docs/
